@@ -157,6 +157,8 @@
         .hero {
             text-align: center;
             padding: 100px 30px;
+            position: relative;
+            z-index: 1;
         }
 
         .hero-logo {
@@ -167,10 +169,11 @@
             align-items: center;
             justify-content: center;
             padding: 0;
-            animation: float 6s ease-in-out infinite;
+            animation: gentleFloat 4s ease-in-out infinite;
             background: white;
             border-radius: 50%;
             box-shadow: 0 20px 60px rgba(0, 138, 187, 0.15);
+            position: relative;
         }
 
         .hero-logo img {
@@ -179,9 +182,14 @@
             object-fit: contain;
         }
 
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
+        /* Gentler float animation that won't interfere with scrolling */
+        @keyframes gentleFloat {
+            0%, 100% { 
+                transform: translateY(0px);
+            }
+            50% { 
+                transform: translateY(-8px);
+            }
         }
 
         .hero h1 {
@@ -1108,16 +1116,8 @@
             }
         });
 
-        // Add parallax effect to hero section
-        window.addEventListener('scroll', () => {
-            const scrolled = window.scrollY;
-            const hero = document.querySelector('.hero');
-            const parallaxSpeed = 0.5;
-            
-            if (hero && scrolled < hero.offsetHeight) {
-                hero.style.transform = `translateY(${scrolled * parallaxSpeed}px)`;
-            }
-        });
+        // Remove parallax effect to keep hero stable during scroll
+        // Hero section will stay in place during scrolling
 
         // Counter animation for stats
         function animateCounters() {
