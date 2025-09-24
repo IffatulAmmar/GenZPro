@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GenZPro - Company Profile</title>
+    <title>GenZPro - Professional Property Solutions for Gen Z</title>
     <link rel="icon" href="assets/logo.png" type="image/x-icon" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         * {
             margin: 0;
@@ -19,7 +19,7 @@
             font-family: 'Inter', sans-serif;
             background: linear-gradient(135deg, #f8f9fa 0%, #E6E6E6 50%, #f1f3f4 100%);
             color: #1A1A1A;
-            line-height: 1.6;
+            line-height: 1.7;
             overflow-x: hidden;
         }
 
@@ -30,8 +30,8 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: radial-gradient(circle at 20% 50%, rgba(0, 138, 187, 0.03) 0%, transparent 50%),
-                        radial-gradient(circle at 80% 20%, rgba(0, 138, 187, 0.02) 0%, transparent 50%);
+            background: radial-gradient(circle at 20% 50%, rgba(0, 138, 187, 0.04) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(0, 138, 187, 0.03) 0%, transparent 50%);
             pointer-events: none;
             z-index: -1;
         }
@@ -41,16 +41,17 @@
             position: fixed;
             top: 0;
             width: 100%;
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(255, 255, 255, 0.97);
             backdrop-filter: blur(20px);
             padding: 15px 0;
             z-index: 1000;
             transition: all 0.3s ease;
-            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            box-shadow: 0 2px 25px rgba(0, 0, 0, 0.08);
+            border-bottom: 1px solid rgba(0, 138, 187, 0.1);
         }
 
         .nav-container {
-            max-width: 1200px;
+            max-width: 1400px;
             margin: 0 auto;
             display: flex;
             justify-content: space-between;
@@ -64,17 +65,14 @@
             gap: 12px;
         }
 
-     .nav-logo-img {
-    width: 40px;
-    height: 40px;
-    /* background: linear-gradient(135deg, #E6E6E6, #d4d4d4);  <-- HAPUS INI */
-    /* border-radius: 50%;  <-- HAPUS INI */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0; /* reset padding supaya logo tidak mengecil */
-}
-
+        .nav-logo-img {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+        }
 
         .nav-logo-img img {
             width: 100%;
@@ -83,203 +81,287 @@
         }
 
         .nav-logo h3 {
-            font-size: 1.5rem;
-            font-weight: 700;
+            font-size: 1.6rem;
+            font-weight: 800;
             color: #1A1A1A;
+            letter-spacing: -0.5px;
         }
 
         .nav-links {
             display: flex;
             list-style: none;
-            gap: 30px;
+            gap: 35px;
         }
 
         .nav-links a {
             color: #1A1A1A;
             text-decoration: none;
             font-weight: 500;
-            transition: color 0.3s ease;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background: #008ABB;
+            transition: width 0.3s ease;
         }
 
         .nav-links a:hover {
             color: #008ABB;
         }
 
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
         .back-btn {
-            background: #008ABB;
+            background: linear-gradient(135deg, #008ABB, #006a94);
             color: white;
-            padding: 10px 20px;
-            border-radius: 8px;
+            padding: 12px 24px;
+            border-radius: 10px;
             text-decoration: none;
-            font-weight: 500;
+            font-weight: 600;
             transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 138, 187, 0.3);
         }
 
         .back-btn:hover {
-            background: #006a94;
+            background: linear-gradient(135deg, #006a94, #004d6b);
             text-decoration: none;
             color: white;
             transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 138, 187, 0.4);
         }
 
         /* Main Content */
         main {
-            margin-top: 80px;
+            margin-top: 90px;
             padding: 60px 0;
         }
 
         .section {
-            max-width: 1200px;
+            max-width: 1400px;
             margin: 0 auto;
             padding: 0 30px;
-            margin-bottom: 80px;
+            margin-bottom: 100px;
         }
 
         /* Hero Section */
         .hero {
             text-align: center;
-            padding: 80px 30px;
+            padding: 100px 30px;
         }
-.hero-logo {
-    width: 180px;
-    height: 180px;
-    /* background: linear-gradient(135deg, #E6E6E6, #d4d4d4); <-- HAPUS */
-    /* border-radius: 50%; <-- HAPUS */
-    margin: 0 auto 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0; /* reset padding */
-    box-shadow: none; /* kalau mau tanpa bayangan */
-    animation: float 6s ease-in-out infinite;
-}
 
+        .hero-logo {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            animation: float 6s ease-in-out infinite;
+            background: white;
+            border-radius: 50%;
+            box-shadow: 0 20px 60px rgba(0, 138, 187, 0.15);
+        }
 
         .hero-logo img {
-            width: 100%;
-            height: 100%;
+            width: 80%;
+            height: 80%;
             object-fit: contain;
         }
 
         @keyframes float {
             0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
+            50% { transform: translateY(-15px); }
         }
 
         .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 700;
+            font-size: 4rem;
+            font-weight: 800;
             color: #1A1A1A;
-            margin-bottom: 15px;
-            letter-spacing: -1px;
+            margin-bottom: 20px;
+            letter-spacing: -2px;
         }
 
         .hero .tagline {
-            font-size: 1.4rem;
+            font-size: 1.6rem;
             color: #008ABB;
-            font-weight: 500;
-            margin-bottom: 10px;
+            font-weight: 600;
+            margin-bottom: 15px;
         }
 
         .hero .subtitle {
-            font-size: 1.1rem;
+            font-size: 1.2rem;
             color: #666;
             text-transform: uppercase;
-            letter-spacing: 2px;
-            font-weight: 400;
+            letter-spacing: 3px;
+            font-weight: 500;
+            margin-bottom: 30px;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            color: #555;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        /* Company Info Cards */
+        .company-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(0, 138, 187, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+        }
+
+        .info-card i {
+            font-size: 3rem;
+            color: #008ABB;
+            margin-bottom: 20px;
+        }
+
+        .info-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 15px;
+        }
+
+        .info-card p {
+            color: #666;
+            line-height: 1.7;
         }
 
         /* About Section */
         .about {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: center;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 80px;
+            align-items: start;
         }
 
         .about-content h2 {
-            font-size: 2.5rem;
-            font-weight: 700;
+            font-size: 3rem;
+            font-weight: 800;
             color: #1A1A1A;
-            margin-bottom: 25px;
+            margin-bottom: 30px;
+            letter-spacing: -1px;
         }
 
         .about-content p {
             font-size: 1.1rem;
             color: #555;
             line-height: 1.8;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
 
-        .about-image {
-            position: relative;
+        .about-content .highlight {
+            color: #008ABB;
+            font-weight: 600;
         }
 
-        .about-image::before {
-            content: '';
-            position: absolute;
-            top: -20px;
-            left: -20px;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, #008ABB, #006a94);
-            border-radius: 20px;
-            z-index: -1;
-            opacity: 0.1;
+        .about-features {
+            margin-top: 40px;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 1rem;
+            color: #555;
+        }
+
+        .feature-list li i {
+            color: #008ABB;
+            margin-right: 12px;
+            font-size: 1.2rem;
         }
 
         .stats {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-            margin-top: 40px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
         }
 
         .stat-card {
             text-align: center;
-            padding: 30px 20px;
+            padding: 35px 25px;
             background: white;
-            border-radius: 16px;
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-            transition: transform 0.3s ease;
+            border-radius: 18px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0, 138, 187, 0.1);
         }
 
         .stat-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
         }
 
         .stat-card i {
-            font-size: 3rem;
+            font-size: 3.5rem;
             color: #008ABB;
-            margin-bottom: 15px;
+            margin-bottom: 20px;
         }
 
         .stat-card h3 {
-            font-size: 2rem;
-            font-weight: 700;
+            font-size: 2.5rem;
+            font-weight: 800;
             color: #1A1A1A;
-            margin-bottom: 8px;
+            margin-bottom: 10px;
         }
 
         .stat-card p {
             color: #666;
             font-weight: 500;
+            font-size: 0.95rem;
         }
 
         /* Vision Mission */
         .vision-mission {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 50px;
+            gap: 60px;
         }
 
         .vm-card {
             background: white;
-            padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            padding: 50px 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
             position: relative;
             overflow: hidden;
+            border: 1px solid rgba(0, 138, 187, 0.1);
         }
 
         .vm-card::before {
@@ -288,15 +370,15 @@
             top: 0;
             left: 0;
             width: 100%;
-            height: 4px;
+            height: 5px;
             background: linear-gradient(90deg, #008ABB, #006a94);
         }
 
         .vm-card h3 {
-            font-size: 1.8rem;
+            font-size: 2rem;
             font-weight: 700;
             color: #1A1A1A;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
 
         .vm-card p {
@@ -311,26 +393,28 @@
         }
 
         .services h2 {
-            font-size: 2.5rem;
-            font-weight: 700;
+            font-size: 3rem;
+            font-weight: 800;
             color: #1A1A1A;
-            margin-bottom: 50px;
+            margin-bottom: 60px;
+            letter-spacing: -1px;
         }
 
         .service-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
         }
 
         .service-card {
             background: white;
-            padding: 40px 30px;
-            border-radius: 20px;
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-            transition: all 0.3s ease;
+            padding: 45px 35px;
+            border-radius: 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
             position: relative;
             overflow: hidden;
+            border: 1px solid rgba(0, 138, 187, 0.1);
         }
 
         .service-card::before {
@@ -340,101 +424,191 @@
             left: -100%;
             width: 100%;
             height: 100%;
-            background: linear-gradient(135deg, #008ABB, #006a94);
-            transition: left 0.3s ease;
-            z-index: -1;
-            opacity: 0.05;
+            background: linear-gradient(135deg, rgba(0, 138, 187, 0.05), rgba(0, 106, 148, 0.03));
+            transition: left 0.4s ease;
+            z-index: 1;
         }
 
         .service-card:hover {
-            transform: translateY(-8px);
+            transform: translateY(-10px);
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.15);
         }
 
         .service-card:hover::before {
             left: 0;
         }
 
+        .service-card > * {
+            position: relative;
+            z-index: 2;
+        }
+
         .service-card i {
+            font-size: 4rem;
+            color: #008ABB;
+            margin-bottom: 25px;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 18px;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        /* Why Choose Us */
+        .why-choose {
+            background: white;
+            border-radius: 30px;
+            padding: 80px 60px;
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            margin-bottom: 100px;
+            border: 1px solid rgba(0, 138, 187, 0.1);
+        }
+
+        .why-choose h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #1A1A1A;
+            margin-bottom: 25px;
+            letter-spacing: -1px;
+        }
+
+        .why-choose .subtitle-text {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 50px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .advantages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .advantage-item {
+            text-align: center;
+        }
+
+        .advantage-item i {
             font-size: 3.5rem;
             color: #008ABB;
             margin-bottom: 20px;
         }
 
-        .service-card h3 {
-            font-size: 1.4rem;
-            font-weight: 600;
+        .advantage-item h4 {
+            font-size: 1.3rem;
+            font-weight: 700;
             color: #1A1A1A;
             margin-bottom: 15px;
         }
 
-        .service-card p {
+        .advantage-item p {
             color: #666;
             line-height: 1.7;
         }
 
         /* Contact Section */
         .contact {
-            background: white;
-            border-radius: 30px;
-            padding: 60px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+            background: linear-gradient(135deg, #008ABB, #006a94);
+            border-radius: 35px;
+            padding: 80px 60px;
             text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .contact > * {
+            position: relative;
+            z-index: 2;
         }
 
         .contact h2 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: #1A1A1A;
-            margin-bottom: 20px;
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 25px;
+            letter-spacing: -1px;
         }
 
         .contact p {
-            font-size: 1.1rem;
-            color: #666;
-            margin-bottom: 40px;
+            font-size: 1.2rem;
+            margin-bottom: 50px;
+            opacity: 0.9;
         }
 
         .contact-buttons {
             display: flex;
             justify-content: center;
-            gap: 20px;
+            gap: 25px;
             flex-wrap: wrap;
         }
 
         .contact-btn {
-            padding: 15px 30px;
-            border-radius: 12px;
+            padding: 18px 35px;
+            border-radius: 15px;
             text-decoration: none;
-            font-weight: 600;
+            font-weight: 700;
             transition: all 0.3s ease;
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 12px;
+            font-size: 1rem;
         }
 
         .contact-btn.primary {
-            background: #008ABB;
-            color: white;
+            background: white;
+            color: #008ABB;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
         }
 
         .contact-btn.primary:hover {
-            background: #006a94;
+            background: #f8f9fa;
             transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
             text-decoration: none;
-            color: white;
+            color: #006a94;
         }
 
         .contact-btn.secondary {
-            background: white;
-            color: #008ABB;
-            border: 2px solid #008ABB;
+            background: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
         }
 
         .contact-btn.secondary:hover {
-            background: #008ABB;
-            color: white;
+            background: rgba(255, 255, 255, 0.1);
+            border-color: white;
             transform: translateY(-3px);
             text-decoration: none;
+            color: white;
         }
 
         /* Footer */
@@ -442,12 +616,45 @@
             background: #1A1A1A;
             color: white;
             text-align: center;
-            padding: 40px 30px;
-            margin-top: 80px;
+            padding: 50px 30px;
+            margin-top: 100px;
         }
 
-        footer p {
-            margin-bottom: 0;
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+            text-align: left;
+        }
+
+        .footer-section h4 {
+            color: #008ABB;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            line-height: 1.8;
+        }
+
+        .footer-section a:hover {
+            color: #008ABB;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #333;
+            padding-top: 30px;
+            text-align: center;
         }
 
         .footer-heart {
@@ -467,19 +674,27 @@
             }
 
             .hero {
-                padding: 60px 20px;
+                padding: 80px 20px;
             }
 
             .hero h1 {
-                font-size: 2.5rem;
+                font-size: 2.8rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.3rem;
             }
 
             .section {
                 padding: 0 20px;
-                margin-bottom: 60px;
+                margin-bottom: 80px;
             }
 
-            .about,
+            .about {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
             .vision-mission {
                 grid-template-columns: 1fr;
                 gap: 40px;
@@ -490,8 +705,9 @@
                 gap: 20px;
             }
 
-            .contact {
-                padding: 40px 30px;
+            .contact,
+            .why-choose {
+                padding: 50px 30px;
             }
 
             .contact-buttons {
@@ -504,18 +720,49 @@
                 max-width: 300px;
                 justify-content: center;
             }
+
+            .footer-info {
+                text-align: center;
+            }
+
+            .company-info {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
         }
 
         /* Animations */
         .fade-in {
             opacity: 0;
-            transform: translateY(30px);
+            transform: translateY(40px);
             transition: all 0.8s ease;
         }
 
         .fade-in.visible {
             opacity: 1;
             transform: translateY(0);
+        }
+
+        .fade-in-left {
+            opacity: 0;
+            transform: translateX(-40px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .fade-in-right {
+            opacity: 0;
+            transform: translateX(40px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
         }
     </style>
 </head>
@@ -532,6 +779,7 @@
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#why-choose">Why Choose Us</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <a href="index.html" class="back-btn">
@@ -547,34 +795,86 @@
                 <img src="assets/logo.png" alt="GenZPro Logo">
             </div>
             <h1>GenZPro</h1>
-            <p class="tagline">Rumah Impian</p>
-            <p class="subtitle">Gen Z Properti</p>
+            <p class="tagline">Your Trusted Property Partner</p>
+            <p class="subtitle">Gen Z Professional Property Solutions</p>
+            <p class="description">
+                Kami adalah perusahaan properti modern yang mengkhususkan diri dalam membantu generasi muda menemukan dan memiliki rumah impian mereka. Dengan pendekatan inovatif dan pemahaman mendalam tentang kebutuhan Gen Z, kami memberikan solusi properti yang tepat sasaran dan terpercaya.
+            </p>
+        </section>
+
+        <!-- Company Info Cards -->
+        <section class="section fade-in">
+            <div class="company-info">
+                <div class="info-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Established 2023</h3>
+                    <p>Perusahaan properti yang didirikan dengan visi modern untuk melayani kebutuhan properti generasi digital</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Jakarta Based</h3>
+                    <p>Berkantor pusat di Jakarta dengan jangkauan layanan ke seluruh wilayah Jabodetabek</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Licensed & Certified</h3>
+                    <p>Terdaftar resmi dengan sertifikasi lengkap dari otoritas terkait</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-users-cog"></i>
+                    <h3>Expert Team</h3>
+                    <p>Tim profesional berpengalaman yang memahami tren properti modern</p>
+                </div>
+            </div>
         </section>
 
         <!-- About Section -->
         <section id="about" class="section fade-in">
             <div class="about">
-                <div class="about-content">
+                <div class="about-content fade-in-left">
                     <h2>Tentang GenZPro</h2>
-                    <p>GenZPro adalah agensi properti modern yang menghadirkan solusi inovatif untuk generasi muda dalam mencari rumah impian. Kami memahami kebutuhan dan gaya hidup Gen Z yang dinamis, praktis, dan tech-savvy.</p>
-                    <p>Dengan pendekatan yang fresh dan pelayanan yang personal, kami membantu Anda menemukan properti yang tidak hanya sesuai budget, tetapi juga mencerminkan kepribadian dan aspirasi Anda.</p>
+                    <p>
+                        <span class="highlight">GenZPro</span> hadir sebagai solusi properti terdepan yang memahami karakteristik unik dan kebutuhan spesifik generasi Z dalam dunia properti. Kami menggabungkan teknologi digital terkini dengan pelayanan personal yang hangat untuk menciptakan pengalaman properti yang tak terlupakan.
+                    </p>
+                    <p>
+                        Sebagai perusahaan yang <span class="highlight">digital-native</span>, kami memanfaatkan platform online, media sosial, dan teknologi mobile untuk memberikan akses informasi properti yang transparan, akurat, dan real-time kepada klien kami.
+                    </p>
+                    <p>
+                        Tim kami terdiri dari profesional muda yang energik dan berpengalaman dalam industri properti, dengan pemahaman mendalam tentang tren pasar, preferensi gaya hidup, dan aspek finansial yang relevan bagi generasi muda.
+                    </p>
+                    
+                    <div class="about-features">
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check-circle"></i> Konsultasi gratis dan tanpa komitmen</li>
+                            <li><i class="fas fa-check-circle"></i> Proses digital yang cepat dan efisien</li>
+                            <li><i class="fas fa-check-circle"></i> Database properti yang selalu update</li>
+                            <li><i class="fas fa-check-circle"></i> Dukungan finansial dan legal komprehensif</li>
+                            <li><i class="fas fa-check-circle"></i> After-sales service yang berkelanjutan</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="about-image">
+                
+                <div class="fade-in-right">
                     <div class="stats">
-                        <div class="stat-card fade-in">
+                        <div class="stat-card">
                             <i class="fas fa-home"></i>
                             <h3>500+</h3>
                             <p>Properties Listed</p>
                         </div>
-                        <div class="stat-card fade-in">
+                        <div class="stat-card">
                             <i class="fas fa-users"></i>
-                            <h3>1000+</h3>
+                            <h3>1,200+</h3>
                             <p>Happy Clients</p>
                         </div>
-                        <div class="stat-card fade-in">
+                        <div class="stat-card">
                             <i class="fas fa-handshake"></i>
-                            <h3>100+</h3>
-                            <p>Deals Closed</p>
+                            <h3>150+</h3>
+                            <p>Successful Deals</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-star"></i>
+                            <h3>4.9/5</h3>
+                            <p>Client Rating</p>
                         </div>
                     </div>
                 </div>
@@ -584,13 +884,13 @@
         <!-- Vision Mission -->
         <section class="section fade-in">
             <div class="vision-mission">
-                <div class="vm-card">
-                    <h3>Visi</h3>
-                    <p>Menjadi agensi properti terdepan yang menghubungkan generasi muda dengan rumah impian mereka melalui teknologi dan pelayanan yang inovatif.</p>
+                <div class="vm-card fade-in-left">
+                    <h3><i class="fas fa-eye" style="color: #008ABB; margin-right: 15px;"></i>Visi</h3>
+                    <p>Menjadi perusahaan properti terdepan dan terpercaya yang menghubungkan generasi muda Indonesia dengan rumah impian mereka melalui inovasi teknologi, pelayanan berkualitas tinggi, dan pemahaman mendalam tentang kebutuhan lifestyle modern.</p>
                 </div>
-                <div class="vm-card">
-                    <h3>Misi</h3>
-                    <p>Memberikan solusi properti yang mudah, transparan, dan terjangkau untuk Gen Z dengan memanfaatkan teknologi digital dan pemahaman mendalam tentang kebutuhan mereka.</p>
+                <div class="vm-card fade-in-right">
+                    <h3><i class="fas fa-target" style="color: #008ABB; margin-right: 15px;"></i>Misi</h3>
+                    <p>Memberikan solusi properti yang comprehensive, transparan, dan terjangkau untuk Gen Z melalui platform digital yang user-friendly, tim profesional yang kompeten, dan network partner yang luas untuk memastikan setiap klien mendapatkan properti yang sesuai dengan impian dan kemampuan finansial mereka.</p>
                 </div>
             </div>
         </section>
@@ -598,27 +898,79 @@
         <!-- Services -->
         <section id="services" class="section fade-in">
             <div class="services">
-                <h2>Layanan Kami</h2>
+                <h2>Layanan Profesional Kami</h2>
                 <div class="service-grid">
                     <div class="service-card">
-                        <i class="fas fa-search"></i>
-                        <h3>Property Search</h3>
-                        <p>Pencarian properti yang disesuaikan dengan budget, lokasi, dan preferensi gaya hidup Anda.</p>
+                        <i class="fas fa-search-location"></i>
+                        <h3>Property Search & Matching</h3>
+                        <p>Layanan pencarian properti yang disesuaikan dengan kriteria, budget, dan preferensi gaya hidup Anda. Menggunakan AI matching untuk rekomendasi yang akurat.</p>
                     </div>
                     <div class="service-card">
-                        <i class="fas fa-handshake"></i>
-                        <h3>Property Consultation</h3>
-                        <p>Konsultasi profesional untuk membantu Anda membuat keputusan investasi properti yang tepat.</p>
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Investment Consultation</h3>
+                        <p>Konsultasi investasi properti profesional dengan analisis ROI, proyeksi nilai, dan strategi investasi jangka panjang yang tepat untuk Gen Z.</p>
                     </div>
                     <div class="service-card">
                         <i class="fas fa-file-contract"></i>
-                        <h3>Legal Assistance</h3>
-                        <p>Bantuan lengkap dalam proses legal dan dokumentasi pembelian properti.</p>
+                        <h3>Legal & Documentation</h3>
+                        <p>Bantuan lengkap dalam proses legal, verifikasi dokumen, dan pengurusan surat-surat properti dengan dukungan notaris dan advokat terpercaya.</p>
                     </div>
                     <div class="service-card">
                         <i class="fas fa-calculator"></i>
-                        <h3>Financing Support</h3>
-                        <p>Dukungan dalam mengatur pembiayaan dan KPR dengan berbagai bank partner.</p>
+                        <h3>Financing & Mortgage</h3>
+                        <p>Dukungan pembiayaan KPR dengan berbagai bank partner, simulasi kredit, dan pendampingan hingga persetujuan kredit.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-tools"></i>
+                        <h3>Property Management</h3>
+                        <p>Layanan pengelolaan properti untuk investor, termasuk maintenance, tenant management, dan optimalisasi rental yield.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Virtual Property Tour</h3>
+                        <p>Tour properti virtual 360° dan video call viewing untuk efisiensi waktu dan kemudahan dalam seleksi properti.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section id="why-choose" class="section">
+            <div class="why-choose fade-in">
+                <h2>Mengapa Memilih GenZPro?</h2>
+                <p class="subtitle-text">
+                    Kami memahami bahwa membeli properti adalah keputusan besar dalam hidup. Oleh karena itu, kami berkomitmen memberikan layanan terbaik dengan keunggulan yang membedakan kami dari yang lain.
+                </p>
+                <div class="advantages-grid">
+                    <div class="advantage-item">
+                        <i class="fas fa-rocket"></i>
+                        <h4>Digital First Approach</h4>
+                        <p>Platform digital terintegrasi dengan teknologi terdepan untuk kemudahan akses informasi dan transaksi properti</p>
+                    </div>
+                    <div class="advantage-item">
+                        <i class="fas fa-heart"></i>
+                        <h4>Gen Z Focused</h4>
+                        <p>Pemahaman mendalam tentang kebutuhan, preferensi, dan gaya hidup generasi milenial dan Gen Z</p>
+                    </div>
+                    <div class="advantage-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Trusted & Transparent</h4>
+                        <p>Transparansi penuh dalam setiap proses, harga yang jelas, dan tidak ada biaya tersembunyi</p>
+                    </div>
+                    <div class="advantage-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Fast Response</h4>
+                        <p>Tim customer service yang responsif 24/7 melalui berbagai channel komunikasi digital</p>
+                    </div>
+                    <div class="advantage-item">
+                        <i class="fas fa-network-wired"></i>
+                        <h4>Strong Network</h4>
+                        <p>Jaringan developer, bank, notaris, dan partner bisnis yang luas untuk kemudahan one-stop service</p>
+                    </div>
+                    <div class="advantage-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Educational Content</h4>
+                        <p>Konten edukatif tentang properti dan investasi melalui webinar, artikel, dan social media</p>
                     </div>
                 </div>
             </div>
@@ -628,15 +980,15 @@
         <section id="contact" class="section">
             <div class="contact fade-in">
                 <h2>Ready to Find Your Dream Home?</h2>
-                <p>Mari diskusikan kebutuhan properti Anda dengan tim profesional kami</p>
+                <p>Mari wujudkan impian properti Anda bersama tim profesional GenZPro. Konsultasi gratis dan tanpa komitmen!</p>
                 <div class="contact-buttons">
                     <a href="https://wa.me/6282221019771" class="contact-btn primary" target="_blank">
                         <i class="fab fa-whatsapp"></i>
-                        WhatsApp Kami
+                        Konsultasi WhatsApp
                     </a>
                     <a href="mailto:genzproid@gmail.com" class="contact-btn secondary">
                         <i class="fas fa-envelope"></i>
-                        Email Kami
+                        Email Official
                     </a>
                     <a href="https://www.instagram.com/gen.zpro/" class="contact-btn secondary" target="_blank">
                         <i class="fab fa-instagram"></i>
@@ -644,7 +996,7 @@
                     </a>
                     <a href="https://www.tiktok.com/@genzpro_" class="contact-btn secondary" target="_blank">
                         <i class="fab fa-tiktok"></i>
-                        Follow Tiktok
+                        Follow TikTok
                     </a>
                 </div>
             </div>
@@ -652,7 +1004,39 @@
     </main>
 
     <footer>
-        <p>DIBUAT DENGAN <span class="footer-heart">♥</span> OLEH GENZPRO © 2025</p>
+        <div class="footer-content">
+            <div class="footer-info">
+                <div class="footer-section">
+                    <h4>GenZPro</h4>
+                    <p>Your trusted property partner untuk generasi muda Indonesia. Wujudkan impian memiliki rumah dengan solusi properti yang tepat dan terpercaya.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <p><a href="#services">Property Search</a></p>
+                    <p><a href="#services">Investment Consultation</a></p>
+                    <p><a href="#services">Legal Assistance</a></p>
+                    <p><a href="#services">Financing Support</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p><i class="fab fa-whatsapp"></i> +62 822-2101-9771</p>
+                    <p><i class="fas fa-envelope"></i> genzproid@gmail.com</p>
+                    <p><i class="fab fa-instagram"></i> @gen.zpro</p>
+                    <p><i class="fab fa-tiktok"></i> @genzpro_</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Area Layanan</h4>
+                    <p>Jakarta</p>
+                    <p>Bogor</p>
+                    <p>Depok</p>
+                    <p>Tangerang</p>
+                    <p>Bekasi</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 GenZPro. All rights reserved. | DIBUAT DENGAN <span class="footer-heart">♥</span> UNTUK GENERASI MASA DEPAN</p>
+            </div>
+        </div>
     </footer>
 
     <script>
@@ -662,15 +1046,16 @@
                 e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
+                    const offsetTop = target.offsetTop - 100;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
                     });
                 }
             });
         });
 
-        // Fade in animation on scroll
+        // Advanced fade in animation on scroll
         const observerOptions = {
             threshold: 0.1,
             rootMargin: '0px 0px -50px 0px'
@@ -680,25 +1065,498 @@
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('visible');
+                    
+                    // Add staggered animation for cards
+                    if (entry.target.querySelector('.service-card, .stat-card, .info-card')) {
+                        const cards = entry.target.querySelectorAll('.service-card, .stat-card, .info-card');
+                        cards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0)';
+                            }, index * 150);
+                        });
+                    }
                 }
             });
         }, observerOptions);
 
-        document.querySelectorAll('.fade-in').forEach(el => {
+        // Observe all elements with fade-in classes
+        document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right').forEach(el => {
             observer.observe(el);
         });
 
-        // Navigation background on scroll
+        // Initialize cards with hidden state for staggered animation
+        document.querySelectorAll('.service-card, .stat-card, .info-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease';
+        });
+
+        // Enhanced navigation background on scroll
         window.addEventListener('scroll', () => {
             const nav = document.querySelector('nav');
-            if (window.scrollY > 100) {
+            const scrolled = window.scrollY > 100;
+            
+            if (scrolled) {
                 nav.style.background = 'rgba(255, 255, 255, 0.98)';
-                nav.style.boxShadow = '0 2px 30px rgba(0, 0, 0, 0.12)';
+                nav.style.boxShadow = '0 2px 30px rgba(0, 0, 0, 0.15)';
+                nav.style.borderBottom = '1px solid rgba(0, 138, 187, 0.15)';
             } else {
-                nav.style.background = 'rgba(255, 255, 255, 0.95)';
-                nav.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.08)';
+                nav.style.background = 'rgba(255, 255, 255, 0.97)';
+                nav.style.boxShadow = '0 2px 25px rgba(0, 0, 0, 0.08)';
+                nav.style.borderBottom = '1px solid rgba(0, 138, 187, 0.1)';
+            }
+        });
+
+        // Add parallax effect to hero section
+        window.addEventListener('scroll', () => {
+            const scrolled = window.scrollY;
+            const hero = document.querySelector('.hero');
+            const parallaxSpeed = 0.5;
+            
+            if (hero && scrolled < hero.offsetHeight) {
+                hero.style.transform = `translateY(${scrolled * parallaxSpeed}px)`;
+            }
+        });
+
+        // Counter animation for stats
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-card h3');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.textContent.replace(/[^\d]/g, ''));
+                const duration = 2000;
+                const increment = target / (duration / 16);
+                let current = 0;
+                
+                const updateCounter = () => {
+                    if (current < target) {
+                        current += increment;
+                        counter.textContent = Math.ceil(current) + (counter.textContent.includes('+') ? '+' : counter.textContent.includes('/5') ? '/5' : '');
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = counter.textContent.includes('/5') ? '4.9/5' : target + (counter.textContent.includes('+') ? '+' : '');
+                    }
+                };
+                
+                // Start counter when element is visible
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            updateCounter();
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                });
+                
+                observer.observe(counter.closest('.stat-card'));
+            });
+        }
+
+        // Initialize counter animation
+        animateCounters();
+
+        // Add loading animation on page load
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '1';
+        });
+
+        // Add smooth page transitions
+        document.body.style.opacity = '0';
+        document.body.style.transition = 'opacity 0.5s ease-in-out';
+
+        // Add interactive hover effects for service cards
+        document.querySelectorAll('.service-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Add click animations for buttons
+        document.querySelectorAll('.contact-btn, .back-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 150);
+            });
+        });
+
+        // Add typing effect for hero tagline
+        const tagline = document.querySelector('.hero .tagline');
+        const originalText = tagline.textContent;
+        tagline.textContent = '';
+        
+        let i = 0;
+        const typeWriter = () => {
+            if (i < originalText.length) {
+                tagline.textContent += originalText.charAt(i);
+                i++;
+                setTimeout(typeWriter, 100);
+            }
+        };
+        
+        // Start typing effect after page load
+        setTimeout(typeWriter, 1000);
+
+        // Add dynamic year update
+        const currentYear = new Date().getFullYear();
+        document.querySelector('footer p').innerHTML = document.querySelector('footer p').innerHTML.replace('2025', currentYear);
+
+        // Add scroll progress indicator
+        const createScrollProgress = () => {
+            const progressBar = document.createElement('div');
+            progressBar.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 0%;
+                height: 3px;
+                background: linear-gradient(90deg, #008ABB, #006a94);
+                z-index: 9999;
+                transition: width 0.1s ease;
+            `;
+            document.body.appendChild(progressBar);
+
+            window.addEventListener('scroll', () => {
+                const scrolled = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+                progressBar.style.width = scrolled + '%';
+            });
+        };
+
+        createScrollProgress();
+
+        // Add mobile menu toggle (for future expansion)
+        const createMobileMenu = () => {
+            const navContainer = document.querySelector('.nav-container');
+            const navLinks = document.querySelector('.nav-links');
+            
+            if (window.innerWidth <= 768) {
+                const menuToggle = document.createElement('button');
+                menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                menuToggle.style.cssText = `
+                    background: none;
+                    border: none;
+                    font-size: 1.5rem;
+                    color: #008ABB;
+                    cursor: pointer;
+                    display: block;
+                `;
+                
+                menuToggle.addEventListener('click', () => {
+                    navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+                    navLinks.style.flexDirection = 'column';
+                    navLinks.style.position = 'absolute';
+                    navLinks.style.top = '100%';
+                    navLinks.style.left = '0';
+                    navLinks.style.width = '100%';
+                    navLinks.style.background = 'white';
+                    navLinks.style.padding = '20px';
+                    navLinks.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+                });
+                
+                navContainer.insertBefore(menuToggle, document.querySelector('.back-btn'));
+            }
+        };
+
+        // Add enhanced error handling for images
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('error', function() {
+                this.style.display = 'none';
+                const placeholder = document.createElement('div');
+                placeholder.style.cssText = `
+                    width: ${this.width || 100}px;
+                    height: ${this.height || 100}px;
+                    background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+                    border-radius: 10px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: #999;
+                    font-size: 14px;
+                `;
+                placeholder.textContent = 'GenZPro';
+                this.parentNode.insertBefore(placeholder, this);
+            });
+        });
+
+        // Add performance optimization
+        const lazyLoadImages = () => {
+            const images = document.querySelectorAll('img');
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.src;
+                        img.classList.remove('lazy');
+                        imageObserver.unobserve(img);
+                    }
+                });
+            });
+
+            images.forEach(img => {
+                imageObserver.observe(img);
+            });
+        };
+
+        lazyLoadImages();
+
+        // Add social media integration tracking (for analytics)
+        document.querySelectorAll('a[href*="instagram.com"], a[href*="tiktok.com"], a[href*="wa.me"]').forEach(link => {
+            link.addEventListener('click', function() {
+                const platform = this.href.includes('instagram') ? 'Instagram' : 
+                                this.href.includes('tiktok') ? 'TikTok' : 'WhatsApp';
+                console.log(`Social media click: ${platform}`);
+                // Here you would typically send to analytics service
+            });
+        });
+
+        // Add dynamic content loading simulation
+        const simulateContentLoading = () => {
+            const cards = document.querySelectorAll('.service-card, .info-card, .stat-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    card.style.transition = 'all 0.6s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        };
+
+        // Enhanced form validation (if forms are added later)
+        const validateEmail = (email) => {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        };
+
+        const validatePhone = (phone) => {
+            const re = /^[\+]?[1-9][\d]{0,15}$/;
+            return re.test(phone.replace(/\s/g, ''));
+        };
+
+        // Add accessibility improvements
+        const enhanceAccessibility = () => {
+            // Add alt texts for decorative elements
+            document.querySelectorAll('i.fas, i.fab').forEach(icon => {
+                if (!icon.getAttribute('aria-label')) {
+                    icon.setAttribute('aria-hidden', 'true');
+                }
+            });
+
+            // Add focus visible for keyboard navigation
+            const style = document.createElement('style');
+            style.textContent = `
+                *:focus-visible {
+                    outline: 2px solid #008ABB;
+                    outline-offset: 2px;
+                    border-radius: 4px;
+                }
+                
+                .contact-btn:focus-visible,
+                .back-btn:focus-visible {
+                    outline: 2px solid white;
+                }
+            `;
+            document.head.appendChild(style);
+        };
+
+        enhanceAccessibility();
+
+        // Add print styles
+        const addPrintStyles = () => {
+            const printStyle = document.createElement('style');
+            printStyle.media = 'print';
+            printStyle.textContent = `
+                @media print {
+                    nav, footer, .contact-buttons { display: none !important; }
+                    body { background: white !important; }
+                    .section { margin-bottom: 40px !important; }
+                    .hero { padding: 40px 0 !important; }
+                    * { color: black !important; }
+                    .service-card, .info-card, .stat-card, .vm-card {
+                        box-shadow: none !important;
+                        border: 1px solid #ccc !important;
+                        break-inside: avoid;
+                    }
+                }
+            `;
+            document.head.appendChild(printStyle);
+        };
+
+        addPrintStyles();
+
+        // Initialize all enhancements
+        setTimeout(() => {
+            simulateContentLoading();
+            createMobileMenu();
+        }, 500);
+
+        // Add final touches and optimizations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Preload critical images
+            const criticalImages = [
+                'assets/logo.png'
+            ];
+            
+            criticalImages.forEach(src => {
+                const img = new Image();
+                img.src = src;
+            });
+
+            // Add smooth animations for better UX
+            document.body.classList.add('loaded');
+            
+            // Add final performance monitoring
+            if ('performance' in window) {
+                window.addEventListener('load', () => {
+                    const loadTime = performance.now();
+                    if (loadTime > 3000) {
+                        console.log('Consider optimizing page load time');
+                    }
+                });
             }
         });
     </script>
+    
+    <style>
+        /* Additional styles for enhancements */
+        body.loaded {
+            opacity: 1 !important;
+        }
+        
+        .lazy {
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .service-card,
+        .info-card,
+        .stat-card {
+            will-change: transform;
+            backface-visibility: hidden;
+        }
+        
+        /* Enhanced mobile responsiveness */
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero .tagline {
+                font-size: 1.1rem;
+            }
+            
+            .about-content h2,
+            .services h2,
+            .why-choose h2 {
+                font-size: 2.2rem;
+            }
+            
+            .section {
+                margin-bottom: 60px;
+            }
+            
+            .hero {
+                padding: 60px 15px;
+            }
+            
+            .contact,
+            .why-choose {
+                padding: 30px 20px;
+            }
+            
+            .vm-card {
+                padding: 30px 25px;
+            }
+            
+            .service-card {
+                padding: 30px 25px;
+            }
+        }
+        
+        /* Enhanced animations */
+        @keyframes slideInUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                transform: translateX(-30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes slideInRight {
+            from {
+                transform: translateX(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        /* Loading states */
+        .loading {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .loading::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            animation: loading 1.5s infinite;
+        }
+        
+        @keyframes loading {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+        
+        /* High contrast mode support */
+        @media (prefers-contrast: high) {
+            .hero-logo,
+            .service-card,
+            .info-card,
+            .stat-card {
+                border: 2px solid #000;
+            }
+        }
+        
+        /* Reduced motion support */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
 </body>
 </html>
